@@ -1,0 +1,6 @@
+[
+  { "id": "atlas", "name": "Atlas", "capacity": 4 },
+  { "id": "borealis", "name": "Borealis", "capacity": 6 },
+  { "id": "cosmos", "name": "Cosmos", "capacity": 10 },
+  { "id": "delta", "name": "Delta", "capacity": 2 }
+]
