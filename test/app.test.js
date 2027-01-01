@@ -37,6 +37,19 @@ test('GET /healthz ignores the query string', async () => {
   assert.deepEqual(await res.json(), { status: 'ok' });
 });
 
+test('GET /api/rooms answers 200 with the four rooms in order', async () => {
+  const res = await fetch(`${baseUrl}/api/rooms`);
+
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get('content-type'), JSON_TYPE);
+  assert.deepEqual(await res.json(), [
+    { id: 'atlas', name: 'Atlas', capacity: 4 },
+    { id: 'borealis', name: 'Borealis', capacity: 6 },
+    { id: 'cosmos', name: 'Cosmos', capacity: 10 },
+    { id: 'delta', name: 'Delta', capacity: 2 },
+  ]);
+});
+
 test('an unknown path answers 404 with a JSON error', async () => {
   const res = await fetch(`${baseUrl}/unknown`);
 
