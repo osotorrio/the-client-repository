@@ -27,4 +27,5 @@ Check that it is up with `curl http://localhost:3000/healthz`, which answers
 npm test
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the conventions of the project.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the conventions of the project and
+[ARCHITECTURE.md](ARCHITECTURE.md) for how the app is built.
